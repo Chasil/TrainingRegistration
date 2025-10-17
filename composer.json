@@ -1,0 +1,12 @@
+{
+  "autoload": {
+    "psr-4": {
+      "modzelewski\\": "./"
+    }
+  },
+  "require": {
+    "smsapi/php-client": "^3.0",
+    "guzzlehttp/psr7": "^1",
+    "tecnickcom/tcpdf": "^6.6"
+  }
+}

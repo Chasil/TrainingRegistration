@@ -1,0 +1,3 @@
+:not(#order_line_items) > tr > td.name > div.training-user-fields {
+  display: none;
+}/*# sourceMappingURL=training-admin.css.map */
